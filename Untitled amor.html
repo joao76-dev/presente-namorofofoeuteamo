@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maria Laura ❤️</title>
+
+<style>
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+    background: linear-gradient(135deg, #ff4d6d, #ff85a2);
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+}
+
+/* INTRO */
+.intro {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #ff4d6d, #ff85a2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    animation: fadeOut 2s ease forwards;
+    animation-delay: 5s;
+}
+
+.intro h1 {
+    font-size: 2.4em;
+    max-width: 90%;
+    animation: zoomIn 2s ease;
+}
+
+@keyframes zoomIn {
+    from { transform: scale(0.6); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes fadeOut {
+    to { opacity: 0; visibility: hidden; }
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+    padding: 60px 15px;
+}
+
+h2 {
+    font-size: 2.6em;
+}
+
+p {
+    font-size: 1.2em;
+    max-width: 700px;
+    margin: 20px auto;
+    line-height: 1.6;
+}
+
+img {
+    width: 260px;
+    max-width: 90%;
+    border-radius: 20px;
+    margin-top: 20px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.4);
+}
+
+button {
+    margin-top: 30px;
+    padding: 15px 25px;
+    font-size: 1.1em;
+    border: none;
+    border-radius: 30px;
+    background: white;
+    color: #ff4d6d;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 90%;
+    max-width: 300px;
+    -webkit-tap-highlight-color: transparent;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+#surpresa {
+    display: none;
+    font-size: 1.4em;
+    margin-top: 30px;
+    color: #fff6c1;
+    animation: aparecer 1.5s ease;
+}
+
+@keyframes aparecer {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* CORAÇÕES */
+.heart {
+    position: fixed;
+    top: -10px;
+    color: #ffccd5;
+    animation: fall linear infinite;
+    z-index: 1;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh);
+        opacity: 0;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .intro h1 { font-size: 1.8em; }
+    h2 { font-size: 2.1em; }
+    p { font-size: 1.1em; }
+    #surpresa { font-size: 1.25em; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- MÚSICA -->
+<audio autoplay loop>
+    <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<!-- INTRO -->
+<div class="intro">
+    <h1>
+        Amor…<br><br>
+        esse presente é só uma pequena forma<br>
+        de mostrar o tamanho do meu amor por você ❤️
+    </h1>
+</div>
+
+<div class="container">
+    <h2>❤️ Minha princesa ❤️</h2>
+
+    <p>
+        Desde que você chegou,  
+        meus dias ficaram mais leves,  
+        meu sorriso mais fácil  
+        e meu coração mais completo.
+    </p>
+
+    <img src="foto.jpg" alt="❤️">
+
+    <p>
+        Você é meu pensamento favorito,  
+        meu lugar seguro  
+        e a melhor escolha que eu faço todos os dias.
+    </p>
+
+    <button onclick="mostrarSurpresa()">Clique aqui, amor 💌</button>
+
+    <div id="surpresa">
+        Amor,<br><br>
+
+        Amar você é sentir paz mesmo com o coração acelerado.  
+        É querer cuidar, proteger, apoiar e estar presente.<br><br>
+
+        Eu não prometo perfeição,  
+        mas prometo verdade, carinho  
+        e amor em cada detalhe.<br><br>
+
+        Obrigado por ser quem você é.  
+        Obrigado por caminhar comigo.<br><br>
+
+        Eu te amo hoje,  
+        amanhã  
+        e em todos os dias que ainda vamos viver juntos. 💖
+    </div>
+
+    <!-- MENSAGEM SECRETA -->
+    <div id="segredo" style="display:none; margin-top:40px; font-size:1.4em; color:#ffe6f0;">
+        <p>
+            <br><br>
+
+            Amor,<br><br>
+
+            se você chegou até aqui,<br>
+            é porque sentiu cada pedacinho do que eu coloquei nesse presente bobo, mas....<br><br>
+
+            A verdade é simples e sincera:<br>
+            eu quero você na minha vida.<br>
+            nos dias bons.<br>
+            nos dias difíceis.<br>
+            em todos eles.<br><br>
+            obg por ser quem voce é sempre
+
+            Meu amor por você não é acaso,<br>
+            não é momento,<br>
+            não é dúvida.<br><br>
+
+            É escolha.<br>
+            É cuidado.<br>
+            É para sempre. ❤️
+        </p>
+    </div>
+
+    <p id="dica" style="margin-top:20px; opacity:0.7;">
+        
+    </p>
+
+</div>
+
+<script>
+function mostrarSurpresa() {
+    document.getElementById("surpresa").style.display = "block";
+    document.getElementById("surpresa").scrollIntoView({ behavior: "smooth" });
+}
+
+/* CORAÇÕES */
+function criarCoracao() {
+    const coracao = document.createElement("div");
+    coracao.classList.add("heart");
+    coracao.innerHTML = "❤️";
+    coracao.style.left = Math.random() * 100 + "vw";
+    coracao.style.fontSize = (Math.random() * 20 + 15) + "px";
+    coracao.style.animationDuration = (Math.random() * 3 + 2) + "s";
+
+    document.body.appendChild(coracao);
+
+    setTimeout(() => coracao.remove(), 5000);
+}
+setInterval(criarCoracao, 300);
+
+/* SEGREDO — 3 CLIQUES */
+let cliques = 0;
+document.body.addEventListener("click", () => {
+    cliques++;
+
+    if (cliques === 3) {
+        const segredo = document.getElementById("segredo");
+        segredo.style.display = "block";
+        segredo.scrollIntoView({ behavior: "smooth" });
+    }
+
+    setTimeout(() => {
+        cliques = 0;
+    }, 1500);
+});
+</script>
+
+</body>
+</html>
